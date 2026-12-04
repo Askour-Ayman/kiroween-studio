@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body { font-family: 'Plus Jakarta Sans', sans-serif; background: #0C0B10; color: #F4F1FA; margin: 0; }
+  .font-mono-tabular { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+}
+
+.studio-artboard-bg {
+  background: radial-gradient(circle at 50% 42%, rgba(245,158,11,.05), transparent 60%),
+    linear-gradient(to right, rgba(255,255,255,.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,.025) 1px, transparent 1px), #0E0D14;
+  background-size: 100% 100%, 28px 28px, 28px 28px;
+}
+
+.k-inp { width: 100%; border-radius: 8px; border: 1px solid rgba(255,255,255,.12); background: #161420; padding: 6px 10px; font-size: 13px; color: #F4F1FA; outline: none; }
+.k-inp:focus { border-color: rgba(251,191,36,.7); }
+.k-box { border-radius: 8px; border: 1px solid rgba(255,255,255,.1); background: #171521; padding: 10px; }
+.k-chip { border-radius: 8px; border: 1px solid rgba(255,255,255,.1); background: #171521; color: rgba(255,255,255,.78); transition: .15s; }
+.k-chip:hover { border-color: rgba(255,255,255,.25); }
+.k-chip-on { border-radius: 8px; border: 1px solid #fbbf24; background: rgba(245,158,11,.15); color: #fff; transition: .15s; }
+.k-pri { border-radius: 8px; background: #f59e0b; color: #120A04; font-weight: 600; transition: .15s; }
+.k-pri:hover { background: #fbbf24; }
+.k-pri:disabled { opacity: .5; }
+.k-lbl { display: block; font-size: 11px; color: rgba(255,255,255,.6); font-weight: 600; margin-bottom: 6px; }
+.k-sub { font-size: 11px; color: rgba(255,255,255,.55); }
+.k-tab { padding: 10px 0; border-bottom: 2px solid transparent; color: rgba(255,255,255,.6); white-space: nowrap; }
+.k-tab:hover { color: #fff; }
+.k-tab-on { padding: 10px 0; border-bottom: 2px solid #fbbf24; color: #fcd34d; background: rgba(245,158,11,.06); white-space: nowrap; }
+.k-row { display: flex; align-items: center; justify-content: space-between; }
+.k-btn { padding: 6px 12px; font-size: 12px; font-weight: 600; white-space: nowrap; display: flex; align-items: center; gap: 6px; }

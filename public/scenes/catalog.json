@@ -1,0 +1,390 @@
+{
+  "themes": [
+    {
+      "id": "midnight-moon",
+      "name": "Midnight Moon",
+      "tagline": "Haunted manor under an amber harvest moon",
+      "accent": "#FF8C38",
+      "glow": "#FFB85C",
+      "inviteText": "#FFB347",
+      "titleText": "#FFF9EE",
+      "titleFlicker": "#FFD89E",
+      "subtitleText": "#F2E6FF",
+      "footerText": "#FFFDF8",
+      "footerMuted": "#E8DCF5",
+      "shadow": "#0B0414",
+      "plaqueBg": "#0A0412",
+      "ghostTint": "#EDE6FF",
+      "pumpkinColor": "#FF8C38",
+      "batEye": "#FF4D4D",
+      "sugarSkull": false
+    },
+    {
+      "id": "blood-moon",
+      "name": "Blood Moon",
+      "tagline": "Crimson eclipse over an iron-gated churchyard",
+      "accent": "#FF6B73",
+      "glow": "#C62035",
+      "inviteText": "#FFA3A8",
+      "titleText": "#FFF5F5",
+      "titleFlicker": "#FFB8BC",
+      "subtitleText": "#FFE0E2",
+      "footerText": "#FFF9F9",
+      "footerMuted": "#F5D0D3",
+      "shadow": "#140105",
+      "plaqueBg": "#160207",
+      "ghostTint": "#FFE4E6",
+      "pumpkinColor": "#FF8C38",
+      "batEye": "#FF4D4D",
+      "sugarSkull": false
+    },
+    {
+      "id": "harvest-night",
+      "name": "Harvest Night",
+      "tagline": "Rustic barn, spinning windmill & scarecrow field at dusk",
+      "accent": "#FFC15E",
+      "glow": "#E8993D",
+      "inviteText": "#FFD97D",
+      "titleText": "#FFFDF7",
+      "titleFlicker": "#FFE799",
+      "subtitleText": "#FFF2D6",
+      "footerText": "#FFFDF8",
+      "footerMuted": "#F7E5C8",
+      "shadow": "#1A0A04",
+      "plaqueBg": "#180903",
+      "ghostTint": "#FFF3DC",
+      "pumpkinColor": "#FF8C38",
+      "batEye": "#FF4D4D",
+      "sugarSkull": false
+    },
+    {
+      "id": "witch-brew",
+      "name": "Witch's Brew",
+      "tagline": "Emerald forest clearing & bubbling cauldron",
+      "accent": "#5CFF8D",
+      "glow": "#42D67E",
+      "inviteText": "#7DFFAA",
+      "titleText": "#F5FFF8",
+      "titleFlicker": "#9EFFBE",
+      "subtitleText": "#DCFFE8",
+      "footerText": "#F7FFF9",
+      "footerMuted": "#D4F5DF",
+      "shadow": "#03120B",
+      "plaqueBg": "#03130C",
+      "ghostTint": "#DFFFEC",
+      "pumpkinColor": "#7DFFAA",
+      "batEye": "#FF4D4D",
+      "sugarSkull": false
+    },
+    {
+      "id": "frankenstein-lab",
+      "name": "Frankenstein Lab",
+      "tagline": "Stormy spire & crackling high-voltage dome",
+      "accent": "#3DD6FF",
+      "glow": "#38BDF8",
+      "inviteText": "#7FE3FF",
+      "titleText": "#F2FBFF",
+      "titleFlicker": "#9FE9FF",
+      "subtitleText": "#D5F1FF",
+      "footerText": "#F7FDFF",
+      "footerMuted": "#C8E6F5",
+      "shadow": "#020813",
+      "plaqueBg": "#030A16",
+      "ghostTint": "#D9F2FF",
+      "pumpkinColor": "#8BE04E",
+      "batEye": "#7FE3FF",
+      "sugarSkull": false
+    },
+    {
+      "id": "dia-de-muertos",
+      "name": "Bone / D\u00eda de Muertos",
+      "tagline": "Marigold ofrenda, papel picado & sugar skulls",
+      "accent": "#FFB000",
+      "glow": "#FFB000",
+      "inviteText": "#FFC94D",
+      "titleText": "#FFF9EA",
+      "titleFlicker": "#FFD97A",
+      "subtitleText": "#FFEFD0",
+      "footerText": "#FFFBF2",
+      "footerMuted": "#F6E3BE",
+      "shadow": "#12061F",
+      "plaqueBg": "#12061F",
+      "ghostTint": "#FFF6E0",
+      "pumpkinColor": "#FF9F1C",
+      "batEye": "#FFB000",
+      "sugarSkull": true
+    },
+    {
+      "id": "haunted-carnival",
+      "name": "Haunted Carnival",
+      "tagline": "Midnight big-top & slowly turning Ferris wheel",
+      "accent": "#FFD23F",
+      "glow": "#FF5D8F",
+      "inviteText": "#FFD23F",
+      "titleText": "#FFF8E8",
+      "titleFlicker": "#FFD9A0",
+      "subtitleText": "#FFE9F4",
+      "footerText": "#FFFBF5",
+      "footerMuted": "#F6D7E6",
+      "shadow": "#0F0418",
+      "plaqueBg": "#12041B",
+      "ghostTint": "#F4E9FF",
+      "pumpkinColor": "#FF6B35",
+      "batEye": "#FFD23F",
+      "sugarSkull": false
+    },
+    {
+      "id": "phantom-masquerade",
+      "name": "Phantom Masquerade",
+      "tagline": "Gilded cathedral ballroom, crystal chandelier & velvet drapes",
+      "accent": "#F4C95D",
+      "glow": "#E6A946",
+      "inviteText": "#F7D97E",
+      "titleText": "#FFF9ED",
+      "titleFlicker": "#FFE09B",
+      "subtitleText": "#F7DFEE",
+      "footerText": "#FFFDF7",
+      "footerMuted": "#EDD6E4",
+      "shadow": "#0B0314",
+      "plaqueBg": "#100518",
+      "ghostTint": "#F9EFFB",
+      "pumpkinColor": "#E8873A",
+      "batEye": "#F4C95D",
+      "sugarSkull": false
+    }
+  ],
+  "templates": [
+    {
+      "id": "haunted-manor",
+      "name": "Haunted Manor",
+      "description": "Victorian manor, amber fireflies & candlelit pumpkins",
+      "themeId": "midnight-moon",
+      "titleFont": "gothic",
+      "eventTitle": "HAUNTED MANOR",
+      "subtitle": "A NIGHT OF SHADOWS & DELIGHTS",
+      "date": "October 31, 2026",
+      "time": "8:00 PM",
+      "location": "Blackwood Manor, 13 Elm Street",
+      "details": "Velvet & Vintage Attire  \u2022  Midnight Toast",
+      "qrMode": "rsvp",
+      "qrCaption": "SCAN TO RSVP",
+      "decorations": {
+        "pumpkin_left": {
+          "kind": "pumpkin",
+          "x": 115.0,
+          "y": 636.0,
+          "scale": 1.0
+        },
+        "pumpkin_right": {
+          "kind": "pumpkin",
+          "x": 424.0,
+          "y": 636.0,
+          "scale": 1.0
+        },
+        "bat_left": {
+          "kind": "bat",
+          "x": 86.0,
+          "y": 196.0,
+          "scale": 1.0
+        },
+        "bat_right": {
+          "kind": "bat",
+          "x": 520.0,
+          "y": 214.0,
+          "scale": 1.0
+        }
+      }
+    },
+    {
+      "id": "witchs-potion",
+      "name": "Witch's Potion",
+      "description": "Emerald forest clearing, flickering candles & brew",
+      "themeId": "witch-brew",
+      "titleFont": "spooky",
+      "eventTitle": "WITCH'S POTION",
+      "subtitle": "ELIXIRS, CHARMS & MIDNIGHT BREW",
+      "date": "October 31, 2026",
+      "time": "9:00 PM",
+      "location": "The Mossy Apothecary",
+      "details": "Cloaks & Hats Encouraged  \u2022  Cauldron Punch",
+      "qrMode": "pass",
+      "qrCaption": "GUEST PASS",
+      "decorations": {
+        "candle_left": {
+          "kind": "candle",
+          "x": 92.0,
+          "y": 620.0,
+          "scale": 1.05
+        },
+        "candle_right": {
+          "kind": "candle",
+          "x": 442.0,
+          "y": 620.0,
+          "scale": 1.05
+        },
+        "ghost_top": {
+          "kind": "ghost",
+          "x": 510.0,
+          "y": 205.0,
+          "scale": 0.9
+        },
+        "pumpkin_front": {
+          "kind": "pumpkin",
+          "x": 388.0,
+          "y": 638.0,
+          "scale": 0.95
+        }
+      }
+    },
+    {
+      "id": "vampire-masquerade",
+      "name": "Vampire Masquerade",
+      "description": "Gilded ballroom, crystal chandelier & velvet curtains",
+      "themeId": "phantom-masquerade",
+      "titleFont": "engraved",
+      "eventTitle": "VAMPIRE MASQUERADE",
+      "subtitle": "CANDLELIT WALTZ & CRIMSON MASK",
+      "date": "October 31, 2026",
+      "time": "10:00 PM",
+      "location": "Grand Cathedral Ballroom",
+      "details": "Masquerade Mask Required  \u2022  Black Tie",
+      "qrMode": "vip",
+      "qrCaption": "VIP ENTRY",
+      "decorations": {
+        "candle_left": {
+          "kind": "candle",
+          "x": 96.0,
+          "y": 625.0,
+          "scale": 1.1
+        },
+        "candle_right": {
+          "kind": "candle",
+          "x": 444.0,
+          "y": 625.0,
+          "scale": 1.1
+        },
+        "bat_left": {
+          "kind": "bat",
+          "x": 98.0,
+          "y": 182.0,
+          "scale": 0.95
+        },
+        "bat_right": {
+          "kind": "bat",
+          "x": 512.0,
+          "y": 192.0,
+          "scale": 0.95
+        }
+      }
+    },
+    {
+      "id": "mad-scientist-lab",
+      "name": "Mad Scientist Lab",
+      "description": "Stormy spire, Tesla coils & high-voltage lightning",
+      "themeId": "frankenstein-lab",
+      "titleFont": "blackletter",
+      "eventTitle": "MAD SCIENTIST LAB",
+      "subtitle": "HIGH VOLTAGE EXPERIMENTS & SPIRITS",
+      "date": "October 31, 2026",
+      "time": "8:30 PM",
+      "location": "Tesla Spire Observatory",
+      "details": "Lab Coats & Goggles  \u2022  Live Voltage Show",
+      "qrMode": "lineup",
+      "qrCaption": "PARTY LINEUP",
+      "decorations": {
+        "skull_left": {
+          "kind": "skull",
+          "x": 110.0,
+          "y": 628.0,
+          "scale": 1.05
+        },
+        "pumpkin_right": {
+          "kind": "pumpkin",
+          "x": 424.0,
+          "y": 632.0,
+          "scale": 0.95
+        },
+        "bat_top": {
+          "kind": "bat",
+          "x": 524.0,
+          "y": 212.0,
+          "scale": 1.0
+        }
+      }
+    }
+  ],
+  "presets": [
+    {
+      "id": "portrait-800x1120",
+      "name": "Portrait Invitation",
+      "dims": "800\u00d71120",
+      "px": [
+        800,
+        1120
+      ],
+      "topBias": 0.55
+    },
+    {
+      "id": "story-1080x1920",
+      "name": "Instagram Story",
+      "dims": "1080\u00d71920",
+      "px": [
+        1080,
+        1920
+      ],
+      "topBias": 0.62
+    },
+    {
+      "id": "square-1080x1080",
+      "name": "Square Post",
+      "dims": "1080\u00d71080",
+      "px": [
+        1080,
+        1080
+      ],
+      "topBias": 0.55
+    },
+    {
+      "id": "landscape-1200x675",
+      "name": "Landscape Pass",
+      "dims": "1200\u00d7675",
+      "px": [
+        1200,
+        675
+      ],
+      "topBias": 0.55
+    }
+  ],
+  "qrModes": [
+    {
+      "id": "rsvp",
+      "label": "RSVP Form",
+      "caption": "SCAN TO RSVP",
+      "note": "Opens your online RSVP confirmation page so guests reply in seconds."
+    },
+    {
+      "id": "pass",
+      "label": "Guest Pass",
+      "caption": "GUEST PASS",
+      "note": "Personal check-in ticket; batch CSV export appends ?guest=Name links."
+    },
+    {
+      "id": "vip",
+      "label": "VIP Entry",
+      "caption": "VIP ENTRY",
+      "note": "Priority door admission badge for special guests and host tables."
+    },
+    {
+      "id": "map",
+      "label": "Venue Map",
+      "caption": "VENUE MAP",
+      "note": "Directs guests straight to venue coordinates or parking instructions."
+    },
+    {
+      "id": "lineup",
+      "label": "Party Lineup",
+      "caption": "PARTY LINEUP",
+      "note": "Shows costume contest times, menu highlights, and evening schedule."
+    }
+  ]
+}

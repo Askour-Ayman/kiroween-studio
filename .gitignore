@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Node / web
+node_modules/
+
+# Misc
+.DS_Store
+*.log
+.env*
+
+# .kiro/ is intentionally tracked — do NOT add it here

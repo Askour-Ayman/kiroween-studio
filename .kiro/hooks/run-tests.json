@@ -1,0 +1,15 @@
+{
+  "hooks": [
+    {
+      "name": "Run Python Tests on Save",
+      "event": "file_save",
+      "filters": {
+        "file_patterns": ["**/*.py"]
+      },
+      "action": {
+        "type": "command",
+        "command": "python -m unittest discover -s tests -v"
+      }
+    }
+  ]
+}
