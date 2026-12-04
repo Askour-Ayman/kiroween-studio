@@ -107,4 +107,3 @@ npm run build   # Production bundle in dist/
 - **Spec-Driven Refactoring**: Organized the dual rendering pipeline (`scene.py` + `rendering.py`) around a single immutable `600×800` coordinate contract so preview, SVG, and PNG exports stay pixel-aligned.
 - **Modular Scene & Sprite Composition**: Separated parametric vector art (`sprites.py`) from theme palettes and scenery (`themes.py`), upgrading early themes and replacing placeholder scenes with bespoke architecture like *Phantom Masquerade*.
 - **Automated Headless QA**: Built `tests/test_core.py` to validate XML well-formedness across all 8 themes, verify peak lightning state preservation during snapshot baking, enforce ISO/IEC 18004 QR capacity limits, and test CSV-to-ZIP `?guest=` batch output.
-written by askour and akdim
